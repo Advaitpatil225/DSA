@@ -7,7 +7,8 @@ public:
             if(nums[i]%2==0&& nums[i]%3==0)
             {
                 sum=sum+nums[i];
-                count++;     
+                count++;
+                 
             }
 
         }
